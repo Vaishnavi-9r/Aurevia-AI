@@ -14,19 +14,6 @@ python -m streamlit run frontend/app.py
 
 The application reads existing datasets from `data/processed/market_cleaned.csv`. It does not require API credentials for its dashboard, historical analysis, calculator, or persistence reference forecasts.
 
-## Optional assistant configuration
-
-Copy `.env.example` to `.env`. The default assistant provider is Google Gemini, using the application-allowlisted free-tier model `gemini-3.5-flash-lite`. Create a key in [Google AI Studio](https://aistudio.google.com/apikey) and set `GEMINI_API_KEY` in your local `.env`; keep `LLM_MODEL=gemini-3.5-flash-lite`. The integration does not switch to another or paid model if a request fails. Gemini free-tier quotas depend on the Google AI Studio project and are shown in its rate-limit dashboard. `.env` is ignored by Git.
-
-| Feature | Environment variables | Behavior without credentials |
-| --- | --- | --- |
-| Typed English/Telugu assistant | `LLM_PROVIDER=gemini`, `GEMINI_API_KEY`, `LLM_MODEL=gemini-3.5-flash-lite` | Assistant explains setup; other pages continue working |
-| Speech-to-text | Browser Web Speech API; no API key | If browser recognition is unsupported or microphone permission is denied, typed chat remains usable |
-| Text-to-speech | Browser `speechSynthesis`; no API key | Playback reports when the browser or selected language voice is unavailable |
-
-The assistant uses only Gemini for generated answers. Browser speech recognition requests `en-IN` or `te-IN`; browser support and recognition service behavior vary, and some browsers may use their own online recognition service. Aurevia does not send recordings to a paid OpenAI speech API or fall back to another transcription provider. Spoken replies use the browser's installed voices; Telugu playback is available only when a Telugu voice is installed and exposed by that browser. Microphone access generally requires localhost or HTTPS. Keep the Gemini key in local `.env`, never in `.env.example` or source control.
-
-The assistant receives the latest available project observation, the persistence reference, and the parity estimate context. It is instructed not to invent market values or make guaranteed purchase or investment recommendations. Do not enter sensitive personal information into third-party AI or speech services.
 
 ## Dashboard pages
 
