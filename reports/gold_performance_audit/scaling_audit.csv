@@ -1,0 +1,6 @@
+horizon,x_scaler_matches_train_fit,y_scaler_matches_train_fit,x_scaler_fit_rows,y_scaler_fit_rows,lstm_output_replay_matches_saved,target_train_mean_usd_oz,target_train_std_usd_oz
+1,True,True,1881,1881,True,1545.3359924673337,278.41964685504996
+2,True,True,1881,1881,True,1545.7768217874675,278.4360237010347
+7,True,True,1881,1881,True,1547.88314827448,278.6665258936911
+10,True,True,1881,1881,True,1549.0338659778292,278.847073394095
+14,True,True,1881,1881,True,1550.5633715599665,279.00653566494026

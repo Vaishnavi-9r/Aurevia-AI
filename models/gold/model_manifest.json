@@ -1,0 +1,98 @@
+{
+  "targets": [
+    "gold_target_1",
+    "gold_target_2",
+    "gold_target_7",
+    "gold_target_10",
+    "gold_target_14"
+  ],
+  "horizons_sessions": [
+    1,
+    2,
+    7,
+    10,
+    14
+  ],
+  "features": [
+    "gold_close",
+    "silver_close",
+    "usd_inr_close",
+    "dxy_close",
+    "wti_crude_close",
+    "brent_crude_close",
+    "wti_negative_event",
+    "usd_inr_close_was_missing",
+    "dxy_close_was_missing",
+    "wti_crude_close_was_missing",
+    "brent_crude_close_was_missing",
+    "gold_close_lag_1",
+    "gold_close_lag_2",
+    "gold_close_lag_3",
+    "gold_close_lag_5",
+    "gold_close_lag_7",
+    "gold_close_lag_10",
+    "gold_close_lag_20",
+    "silver_close_lag_1",
+    "silver_close_lag_2",
+    "silver_close_lag_3",
+    "silver_close_lag_5",
+    "silver_close_lag_7",
+    "silver_close_lag_10",
+    "silver_close_lag_20",
+    "gold_close_daily_return",
+    "silver_close_daily_return",
+    "gold_close_ma_5",
+    "gold_close_volatility_5",
+    "gold_close_ma_10",
+    "gold_close_volatility_10",
+    "gold_close_ma_20",
+    "gold_close_volatility_20",
+    "silver_close_ma_5",
+    "silver_close_volatility_5",
+    "silver_close_ma_10",
+    "silver_close_volatility_10",
+    "silver_close_ma_20",
+    "silver_close_volatility_20",
+    "usd_inr_close_daily_return",
+    "dxy_close_daily_return",
+    "brent_crude_close_daily_return",
+    "wti_crude_change",
+    "day_of_week",
+    "month"
+  ],
+  "excluded_volume_columns": [
+    "gold_volume",
+    "silver_volume",
+    "wti_crude_volume",
+    "brent_crude_volume"
+  ],
+  "gap_observations": 14,
+  "split_rows": {
+    "train": 1881,
+    "validation": 392,
+    "test": 407
+  },
+  "feature_date_ranges": {
+    "train": [
+      "2016-02-02",
+      "2023-07-27"
+    ],
+    "validation": [
+      "2023-08-17",
+      "2025-03-10"
+    ],
+    "test": [
+      "2025-03-31",
+      "2026-11-09"
+    ]
+  },
+  "libraries": {
+    "xgboost": "3.4.1",
+    "scikit_learn": "1.9.0",
+    "torch": "2.13.0+cpu"
+  },
+  "features_csv_sha256": "ff5baeb126c706bad7a1b801b5f9786caf28b4c02b7cd2caa10ff9b2b7f0e1f8",
+  "feature_rows": 2708,
+  "feature_date_start": "2016-02-02",
+  "feature_date_end": "2026-11-09"
+}

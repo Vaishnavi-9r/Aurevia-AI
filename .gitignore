@@ -1,0 +1,18 @@
+# Local environment and secrets
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter runtime and transient outputs
+.ipynb_checkpoints/
+.jupyter/
+.jupyter_runtime/
+.ipython/
+
+# Model artifacts are generated locally
+models/**/*.joblib
+models/**/*.pkl
+
+# Preserve the existing raw and processed CSV datasets in version control by default.

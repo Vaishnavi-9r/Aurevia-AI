@@ -1,0 +1,17 @@
+# Runtime and notebook environment (installed versions in the existing Python 3.14 environment were inspected).
+notebook>=7.6
+ipykernel>=7.3
+jupyter>=1.1
+
+# Data analysis and machine learning
+pandas>=3.0
+numpy>=2.5
+matplotlib>=3.11
+scikit-learn>=1.9
+xgboost>=3.4
+joblib>=1.5
+yfinance>=1.8
+torch>=2.13
+streamlit>=1.60
+requests>=2.32
+python-dotenv>=1.1

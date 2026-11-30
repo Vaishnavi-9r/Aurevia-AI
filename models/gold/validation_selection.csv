@@ -1,0 +1,21 @@
+horizon_sessions,model,validation_MAE,selected_config
+1,xgboost,366.37134225027904,"{'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.04}"
+1,random_forest,360.5620049899354,"{'n_estimators': 150, 'max_features': 0.7, 'min_samples_leaf': 3}"
+1,lstm,337.11450786979833,"lookback=20, best_epoch=29, hidden=32"
+1,naive_persistence,16.94719773895886,latest known gold_close
+2,xgboost,375.415604260503,"{'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.04}"
+2,random_forest,376.4788380585694,"{'n_estimators': 150, 'max_features': 0.7, 'min_samples_leaf': 3}"
+2,lstm,285.8955423783283,"lookback=20, best_epoch=29, hidden=32"
+2,naive_persistence,24.20204193738042,latest known gold_close
+7,xgboost,412.2085406245018,"{'n_estimators': 300, 'max_depth': 4, 'learning_rate': 0.03}"
+7,random_forest,399.8609412340162,"{'n_estimators': 150, 'max_features': 0.7, 'min_samples_leaf': 3}"
+7,lstm,337.0214725416534,"lookback=20, best_epoch=29, hidden=32"
+7,naive_persistence,48.41274619589046,latest known gold_close
+10,xgboost,419.4559572180923,"{'n_estimators': 200, 'max_depth': 3, 'learning_rate': 0.04}"
+10,random_forest,409.61963837318234,"{'n_estimators': 150, 'max_features': 0.7, 'min_samples_leaf': 3}"
+10,lstm,362.72481396733497,"lookback=20, best_epoch=28, hidden=32"
+10,naive_persistence,57.78035066565689,latest known gold_close
+14,xgboost,426.0234842105788,"{'n_estimators': 300, 'max_depth': 4, 'learning_rate': 0.03}"
+14,random_forest,425.1698265395506,"{'n_estimators': 150, 'max_features': 0.7, 'min_samples_leaf': 3}"
+14,lstm,398.66228064712215,"lookback=20, best_epoch=17, hidden=32"
+14,naive_persistence,67.86121695382255,latest known gold_close

@@ -1,0 +1,6 @@
+horizon_sessions,train_rows,validation_rows,train_label_end,validation_label_start,validation_label_end,max_validation_target_before_test_boundary
+1,1881,392,2023-07-28,2023-08-18,2025-03-11,True
+2,1881,392,2023-07-31,2023-08-21,2025-03-12,True
+7,1881,392,2023-08-07,2023-08-28,2025-03-19,True
+10,1881,392,2023-08-10,2023-08-31,2025-03-24,True
+14,1881,392,2023-08-16,2023-09-07,2025-03-28,True
